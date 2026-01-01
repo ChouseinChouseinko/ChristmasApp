@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ChristmasApp</string>
+    <string name="welcome_message">Merry Christmas</string>
+    <string name="write_anything">What are your expectections from the new year?</string>
+    <string name="new_game">New Game</string>
+    <string name="help">Help</string>
+    <string name="sec_wel_msg">You are almost here with Us!</string>
+    <string name="language">Which language you want to learn?</string>
+    <string name="html">HTML/CSS/JS</string>
+    <string name="python">Python</string>
+    <string name="HtmlCssJs_FirstPage">Let\'s dive into Front end Development</string>
+    <string name="underthetitle_htmlcssjs">Roadmap to become Front end developer</string>
+    <string name="neartocss">2.</string>
+    <string name="neartojs">3.</string>
+    <string name="scopeofhtml">Structure</string>
+    <string name="scopeofcss">Design</string>
+    <string name="scopeofjs">Functionality</string>
+    <string name="message_user">To start your journey press to the image for which you want to learn!</string>
+</resources>
